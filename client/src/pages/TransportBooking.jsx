@@ -26,7 +26,7 @@ export default function TransportBooking() {
     e.preventDefault();
     setError('');
 
-    // --- HACKATHON FEATURE: SMS Fallback (Zero-Internet Booking) ---
+    // --- FEATURE: SMS Fallback (Zero-Internet Booking) ---
     if (!navigator.onLine) {
       const smsBody = `TRANSPORT ${formData.vehicle_name} FROM ${formData.pickup_location} TO ${formData.drop_location} ON ${formData.booking_date}`;
       const phoneNumber = '+919876543210';

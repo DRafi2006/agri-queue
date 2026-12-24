@@ -63,7 +63,7 @@ export default function SlotBooking() {
   const handleBook = async () => {
     setError('');
     
-    // --- HACKATHON FEATURE: SMS Fallback (Zero-Internet Booking) ---
+    // --- FEATURE: SMS Fallback (Zero-Internet Booking) ---
     if (!navigator.onLine) {
       const smsBody = `BOOK MANDI ${selectedCenter.id} ${selectedDate} ${selectedSlot} ${cropType} ${quantity || 0}`;
       // In a real scenario, this would be a Twilio Toll-Free number

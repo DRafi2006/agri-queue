@@ -82,7 +82,7 @@ export default function MapView() {
               />
               {filteredCenters.map(c => (
                 <div key={c.id}>
-                  {/* --- HACKATHON FEATURE: Live Crowd Heatmap --- */}
+                  {/* --- FEATURE: Live Crowd Heatmap --- */}
                   <Circle 
                     center={[c.location_lat, c.location_lng]} 
                     pathOptions={{ 
